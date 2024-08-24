@@ -8,3 +8,6 @@ In general, DualDrill framework is trying to provide a easy to use libraries for
 * Mathmatic libraries for graphics/geometric calculations, including classic vector/matrics based libraries and experimental geometric algebra based libraries
 * Runtime libraries for clents, espcially framework runtime libraries in js for browser clients and python client for IPython/Jupyter/Notebook environments
 * Editor experience providing via VSCode extensions
+* Opinioned limited UI libraries via html/js
+
+
