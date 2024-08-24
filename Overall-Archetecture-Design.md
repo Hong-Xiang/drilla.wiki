@@ -1,4 +1,4 @@
-In general, DualDrill framework is trying to provide a easy to use libraries for code-first interactive/batched (distribute) applications using GPU for computation and simulation. To achieve this, DualDrill framework is going to provide following functionalities:
+In general, DualDrill framework is trying to provide a easy to use libraries for code-first scientific computing/visualization interactive/batched (distribute) applications using GPU for computation and simulation. To achieve this, DualDrill framework is going to provide following functionalities:
 
 * Provide basic application infrastructure leveraging .NET platform, including system api's, async/await systems by .NET and dependency injections systems, etc. Currently focusing on supporting Windows and Linux.
 * Managed Graphics and Cuda API bindings/wrappers for easier and safer GPU application development in C#. Currently focusing on providing WebGPU(native) and Vulkan Apis.
